@@ -1,0 +1,52 @@
+import java.util.HashMap;
+import java.util.Map;
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+
+/**
+ *
+ * @author Shanvi and Gyan
+ */
+
+
+
+// USING BYTE STREAM 
+public class Shan11 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        // TODO code application logic here
+         // Create HashMap
+        HashMap<Integer, String> map = new HashMap<>();
+
+        // 1. Insert key-value pairs
+        map.put(1, "Apple");
+        map.put(2, "Banana");
+        map.put(3, "Mango");
+        map.put(4, "Orange");
+
+        System.out.println("Initial Map: " + map);
+
+        // 2. Retrieve value using key
+        int key = 2;
+        if (map.containsKey(key)) {
+            System.out.println("Value for key " + key + " = " + map.get(key));
+        } else {
+            System.out.println("Key not found");
+        }
+         // 3. Remove entry
+            map.remove(3);
+        System.out.println("After removing key 3: " + map);
+
+        // 4. Iterate through the map
+        System.out.println("Iterating using entrySet:");
+        for (Map.Entry<Integer, String> entry : map.entrySet()) {
+            System.out.println("Key: " + entry.getKey() +
+                               ", Value: " + entry.getValue());
+        }
+    }
+}
